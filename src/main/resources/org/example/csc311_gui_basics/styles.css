@@ -1,0 +1,14 @@
+.name-label{
+    -fx-font-size: 24px;
+    -fx-paddomg: 10px;
+}
+.button{
+    -fx-background-color: pink;
+    -fx-text-fill: white;
+    -fx-padding:10px 20px;
+    -fx-cursor:hand;
+
+
+}
+
+

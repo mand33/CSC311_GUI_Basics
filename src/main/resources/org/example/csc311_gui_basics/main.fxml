@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?xml version="1.0" encoding="UTF-8"?>
+<VBox fx:controller="org.example.csc311_gui_basics.Controller" prefHeight="400.0" prefWidth="640.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <MenuBar VBox.vgrow="NEVER">
+            <menus>
+                <!-- Your Menu items -->
+            </menus>
+        </MenuBar>
+        <AnchorPane maxHeight="-1.0" maxWidth="-1.0" prefHeight="-1.0" prefWidth="-1.0" VBox.vgrow="ALWAYS">
+            <children>
+                <Label alignment="CENTER" layoutX="155.0" layoutY="177.0" textAlignment="CENTER" textFill="#9f9f9f" wrapText="false">
+
+                </Label>
+                <Label layoutX="215.0" layoutY="127.0" prefHeight="101.0" prefWidth="173.0" text="        Amanda" textAlignment="RIGHT" textFill="#c64b97">
+
+                </Label>
+                <Button layoutX="215.0" layoutY="250.0" text="Rotate" onAction="#handleRotate" />
+            </children>
+        </AnchorPane>
+    </children>
+</VBox>
+
